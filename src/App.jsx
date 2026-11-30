@@ -32,10 +32,7 @@ function Header() {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-steel-900/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <a href="#topo" className="flex items-center gap-2.5" aria-label={BUSINESS.name}>
-          <img src="/img/logo.webp" alt="" className="h-10 w-10 rounded-md" />
-          <span className="font-display text-base font-extrabold uppercase leading-none text-white">
-            Atacadão <span className="text-forge">Ferrosul</span>
-          </span>
+          <img src="/img/logo-transparente.webp" alt={BUSINESS.name} width="600" height="241" className="h-11 w-auto" />
         </a>
         <nav className="hidden items-center gap-7 text-sm font-medium text-slate-300 md:flex">
           <a href="#produtos" className="hover:text-white">Produtos</a>
