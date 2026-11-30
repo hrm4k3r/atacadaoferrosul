@@ -56,20 +56,19 @@ function Header() {
 function Hero() {
   return (
     <section id="topo" className="relative isolate overflow-hidden bg-steel-950">
-      <img src={img('hero')} alt="" fetchPriority="high" className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40" />
+      <img src={img('hero-telhas')} alt="" fetchPriority="high" className="absolute inset-0 -z-20 h-full w-full object-cover opacity-40" />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-steel-950 via-steel-950/85 to-steel-950/30" />
       <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24 lg:py-28">
         <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-forge/40 bg-forge/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-forge">
-          <span className="h-1.5 w-1.5 rounded-full bg-forge" /> São Lourenço – MG
+          <span className="h-1.5 w-1.5 rounded-full bg-forge" /> Telhas de galvalume · São Lourenço – MG
         </p>
         <h1 className="font-display max-w-3xl text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-6xl">
-          Ferro e aço pro <span className="text-forge">seu projeto</span>, direto no atacado.
+          Telhas de galvalume com o <span className="text-forge">melhor preço</span>.
         </h1>
         <p className="mt-6 max-w-xl text-lg text-slate-300">
-          Vergalhão, tela soldada, metalon, tubos, perfis, chapas e telhas. Para obra, reforma, serralheria ou indústria — peça seu orçamento agora, sem sair de casa.
-        </p>
+          Telhas metálicas e termoacústicas para casa, galpão e comércio — e tudo em ferro e aço pra sua obra: vergalhão, tela soldada, metalon, tubos e perfis. Peça seu orçamento agora, sem sair de casa.</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento de ferro e aço." label="Pedir orçamento no WhatsApp" className="text-base" />
+          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento de telhas de galvalume." label="Orçar telhas no WhatsApp" className="text-base" />
           <a
             href="#produtos"
             className="inline-flex items-center justify-center rounded-lg border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
@@ -111,8 +110,9 @@ function Products() {
       </div>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {PRODUCTS.map((p) => (
-          <article key={p.name} className="group overflow-hidden rounded-xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl">
-            <div className="aspect-[4/3] overflow-hidden bg-slate-200">
+          <article key={p.name} className={`group relative overflow-hidden rounded-xl border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl ${p.featured ? 'border-forge ring-2 ring-forge sm:col-span-2' : 'border-slate-200'}`}>
+            {p.featured && <span className="absolute left-3 top-3 z-10 rounded bg-forge px-3 py-1 font-display text-xs font-extrabold uppercase text-steel-950">Destaque · melhor preço</span>}
+            <div className={`overflow-hidden bg-slate-200 ${p.featured ? 'aspect-[4/3] sm:aspect-[16/8]' : 'aspect-[4/3]'}`}>
               <img src={img(p.img)} alt={`${p.name} em estoque`} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
             </div>
             <div className="p-5">
