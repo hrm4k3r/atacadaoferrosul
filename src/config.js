@@ -7,7 +7,7 @@ export const BUSINESS = {
   neighborhood: 'Nossa Senhora de Fátima',
   city: 'São Lourenço – MG',
   cep: '37470-000',
-  hours: 'Segunda a sexta, das 9h às 18h',
+  hours: 'Segunda a sexta, das 8h às 17h',
   instagram: 'https://www.instagram.com/ferrosulaco',
 }
 
