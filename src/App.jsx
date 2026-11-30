@@ -32,8 +32,8 @@ function Header() {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-steel-900/95 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <a href="#topo" className="flex items-center gap-2.5" aria-label={BUSINESS.name}>
-          <span className="grid h-9 w-9 place-items-center rounded-md bg-forge font-display text-xl font-extrabold text-steel-950">F</span>
-          <span className="font-display text-xl font-bold uppercase leading-none text-white">
+          <img src="/img/logo.webp" alt="" className="h-10 w-10 rounded-md" />
+          <span className="font-display text-base font-extrabold uppercase leading-none text-white">
             Atacadão <span className="text-forge">Ferrosul</span>
           </span>
         </a>
@@ -65,7 +65,7 @@ function Hero() {
         <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-forge/40 bg-forge/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-forge">
           <span className="h-1.5 w-1.5 rounded-full bg-forge" /> São Lourenço – MG
         </p>
-        <h1 className="font-display max-w-3xl text-5xl font-extrabold uppercase leading-[0.95] text-white sm:text-7xl">
+        <h1 className="font-display max-w-3xl text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-6xl">
           Ferro e aço pro <span className="text-forge">seu projeto</span>, direto no atacado.
         </h1>
         <p className="mt-6 max-w-xl text-lg text-slate-300">
@@ -109,7 +109,7 @@ function Products() {
     <section id="produtos" className="mx-auto max-w-6xl px-5 py-20">
       <div className="max-w-2xl">
         <p className="text-sm font-bold uppercase tracking-widest text-forge-600">Catálogo</p>
-        <h2 className="font-display mt-2 text-4xl font-extrabold uppercase text-steel-900 sm:text-5xl">O que você encontra aqui</h2>
+        <h2 className="font-display mt-2 text-3xl font-extrabold uppercase text-steel-900 sm:text-4xl">O que você encontra aqui</h2>
         <p className="mt-3 text-slate-600">Preço e bitola variam por medida. Toque em “Orçar” e fale direto com a loja.</p>
       </div>
       <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -161,7 +161,7 @@ function Garimpo() {
         </div>
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-forge">Oportunidade no pátio</p>
-          <h2 className="font-display mt-2 text-4xl font-extrabold uppercase sm:text-5xl">Cadeiras de escritório usadas e ferro por metro</h2>
+          <h2 className="font-display mt-2 text-3xl font-extrabold uppercase sm:text-4xl">Cadeiras de escritório usadas e ferro por metro</h2>
           <p className="mt-4 text-slate-300">
             Chegaram cadeiras giratórias Marelli usadas, com braços reguláveis e base de 5 rodízios — boas para escritório, home office ou estudo. Retire na loja, sem frete e sem intermediário.
           </p>
@@ -182,7 +182,7 @@ function Store() {
       <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-forge-600">Por que a Ferrosul</p>
-          <h2 className="font-display mt-2 text-4xl font-extrabold uppercase text-steel-900 sm:text-5xl">Estoque à vista. Atendimento sem rodeio.</h2>
+          <h2 className="font-display mt-2 text-3xl font-extrabold uppercase text-steel-900 sm:text-4xl">Estoque à vista. Atendimento sem rodeio.</h2>
           <dl className="mt-8 space-y-6">
             {WHY.map((w) => (
               <div key={w.t} className="flex gap-4">
@@ -225,7 +225,7 @@ function QuoteForm() {
     <section id="orcamento" className="bg-gradient-to-br from-forge to-amber-500">
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-20 md:grid-cols-2">
         <div>
-          <h2 className="font-display text-4xl font-extrabold uppercase leading-none text-steel-950 sm:text-6xl">Orçamento em minutos</h2>
+          <h2 className="font-display text-3xl font-extrabold uppercase leading-tight text-steel-950 sm:text-5xl">Orçamento em minutos</h2>
           <p className="mt-4 max-w-md text-lg text-steel-900/80">Diga o que precisa e as medidas. Você cai direto no WhatsApp da loja com a mensagem pronta.</p>
         </div>
         <form onSubmit={submit} className="rounded-2xl bg-white p-6 shadow-2xl sm:p-8">
@@ -256,7 +256,7 @@ function Location() {
       <div className="grid gap-8 lg:grid-cols-[1fr_1.4fr]">
         <div>
           <p className="text-sm font-bold uppercase tracking-widest text-forge-600">Como chegar</p>
-          <h2 className="font-display mt-2 text-4xl font-extrabold uppercase text-steel-900 sm:text-5xl">Venha buscar na loja</h2>
+          <h2 className="font-display mt-2 text-3xl font-extrabold uppercase text-steel-900 sm:text-4xl">Venha buscar na loja</h2>
           <address className="mt-6 space-y-1 text-lg not-italic text-slate-700">
             <p className="font-semibold text-steel-900">{BUSINESS.name}</p>
             <p>{BUSINESS.address}</p>
