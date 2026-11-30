@@ -8,7 +8,7 @@ export const PRODUCTS = [
   { name: 'Telhas', sub: 'Termoacústicas e metálicas', img: 'telhas', use: 'Casas, galpões e comércios' },
 ]
 
-export const ALSO = ['Chapas de ferro', 'Vigas', 'Perfis', 'Ferro usado por metro']
+export const ALSO = ['Chapas de ferro', 'Vigas', 'Treliça pronta', 'Galvalume', 'Ferro usado por metro']
 
 export const GALLERY = [
   { img: 'galeria-1', alt: 'Estante com metalons, tubos e perfis organizados por tipo' },

@@ -278,6 +278,12 @@ function Location() {
           className="h-80 w-full rounded-xl border-0 shadow-md lg:h-full lg:min-h-[22rem]"
         />
       </div>
+      <figure className="relative mt-8 overflow-hidden rounded-xl shadow-md">
+        <img src={img('fachada')} alt="Fachada da Atacadão Ferrosul com a placa e o caminhão vermelho no pátio" width="1100" height="715" loading="lazy" className="aspect-[4/3] w-full object-cover sm:aspect-[16/8]" />
+        <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-steel-950/90 to-transparent px-5 pb-4 pt-12 text-sm font-medium text-white sm:text-base">
+          É fácil de achar: procure a placa da Ferrosul e o caminhão vermelho no pátio.
+        </figcaption>
+      </figure>
     </section>
   )
 }
