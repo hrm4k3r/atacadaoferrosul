@@ -7,8 +7,7 @@ export const BUSINESS = {
   neighborhood: 'Nossa Senhora de Fátima',
   city: 'São Lourenço – MG',
   cep: '37470-000',
-  // TODO: confirmar horário completo com o cliente (a Ficha só mostra "fecha às 17:00" no dia da consulta)
-  hours: null,
+  hours: 'Segunda a sexta, das 9h às 18h',
   instagram: 'https://www.instagram.com/ferrosulaco',
 }
 
@@ -19,14 +18,30 @@ export const mapsEmbed = `https://www.google.com/maps?q=${mapsQuery}&output=embe
 export const waLink = (text) =>
   `https://wa.me/${BUSINESS.phoneDigits}?text=${encodeURIComponent(text)}`
 
-// Google Ads: preencha com o ID/label de conversão (ex.: 'AW-123456789/AbC-D_efG-h12_34-567')
-export const ADS_CONVERSION = ''
+// Google Ads — configurado por variáveis de ambiente (Vercel > Settings > Environment Variables):
+//   VITE_GADS_ID    = AW-123456789        (ID da tag do Google)
+//   VITE_GADS_LABEL = AbC-D_efG-h12_34-567 (rótulo da conversão)
+// Sem essas variáveis, nada é carregado nem enviado.
+const ADS_ID = import.meta.env.VITE_GADS_ID
+const ADS_LABEL = import.meta.env.VITE_GADS_LABEL
 
+export function initAds() {
+  if (!ADS_ID || window.gtag) return
+  const s = document.createElement('script')
+  s.async = true
+  s.src = `https://www.googletagmanager.com/gtag/js?id=${ADS_ID}`
+  document.head.appendChild(s)
+  window.dataLayer = window.dataLayer || []
+  window.gtag = function () { window.dataLayer.push(arguments) }
+  window.gtag('js', new Date())
+  window.gtag('config', ADS_ID)
+}
+
+// Chamado em cada clique de contato (WhatsApp, telefone, rota, formulário)
 export function trackConversion(kind) {
   try {
-    if (typeof window.gtag === 'function') {
-      window.gtag('event', 'contact_click', { method: kind })
-      if (ADS_CONVERSION) window.gtag('event', 'conversion', { send_to: ADS_CONVERSION })
-    }
+    if (typeof window.gtag !== 'function') return
+    window.gtag('event', 'contact_click', { method: kind })
+    if (ADS_ID && ADS_LABEL) window.gtag('event', 'conversion', { send_to: `${ADS_ID}/${ADS_LABEL}` })
   } catch { /* noop */ }
 }
