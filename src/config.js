@@ -8,7 +8,7 @@ export const BUSINESS = {
   city: 'São Lourenço – MG',
   cep: '37470-000',
   hours: 'Segunda a sexta, das 8h às 17h',
-  instagram: 'https://www.instagram.com/ferrosulaco',
+  instagram: 'https://www.instagram.com/atacadaoferrosul',
 }
 
 export const mapsQuery = encodeURIComponent('Atacadão Ferrosul, Rua José Carbone Filho, 45, São Lourenço - MG')
