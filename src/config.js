@@ -8,6 +8,7 @@ export const BUSINESS = {
   city: 'São Lourenço – MG',
   cep: '37470-000',
   hours: 'Segunda a sexta, das 8h às 17h',
+  serviceArea: 'São Lourenço, Pouso Alto, Itamonte, Cristina, Carmo de Minas e região (raio de 50 km)',
   instagram: 'https://www.instagram.com/atacadaoferrosul',
 }
 
