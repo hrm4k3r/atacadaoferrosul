@@ -68,14 +68,14 @@ function Hero() {
         <p className="mt-6 max-w-xl text-lg text-slate-300">
           Telhas sanduíche (termoacústicas), galvanizadas e galvalume para casa, galpão e comércio — e tudo em ferro e aço pra sua obra: vergalhão, tela soldada, metalon, tubos e perfis. Peça seu orçamento agora, sem sair de casa.</p>
         <div className="mt-6 inline-flex flex-wrap items-center gap-x-4 gap-y-1 rounded-xl border border-forge/50 bg-forge/10 px-5 py-3">
-          <span className="font-display text-3xl font-extrabold text-forge">R$ 36,00</span>
+          <span className="font-display text-3xl font-extrabold text-forge"><small className="mr-1 text-sm font-semibold uppercase text-slate-300">a partir de</small>R$ 36,00</span>
           <span className="text-sm text-slate-200">
             <strong className="block text-white">Telha trapezoidal galvalume</strong>
-            média por metro · valor sujeito a confirmação
+            o metro · valor sujeito a confirmação
           </span>
         </div>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento da telha trapezoidal galvalume (média de R$ 36,00 o metro)." label="Orçar telhas no WhatsApp" className="text-base" />
+          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento da telha trapezoidal galvalume (a partir de R$ 36,00 o metro)." label="Orçar telhas no WhatsApp" className="text-base" />
           <a
             href="#produtos"
             className="inline-flex items-center justify-center rounded-lg border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"

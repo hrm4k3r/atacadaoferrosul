@@ -1,5 +1,5 @@
 export const PRODUCTS = [
-  { name: 'Telhas', sub: 'Sanduíche, galvanizadas e galvalume', img: 'telhas-destaque', use: 'Trapezoidal galvalume: média de R$ 36,00 o metro. Sanduíche e galvanizadas: consulte tipos, tamanhos e cores', featured: true },
+  { name: 'Telhas', sub: 'Sanduíche, galvanizadas e galvalume', img: 'telhas-destaque', use: 'Trapezoidal galvalume a partir de R$ 36,00 o metro. Sanduíche e galvanizadas: consulte tipos, tamanhos e cores', featured: true },
   { name: 'Vergalhão', sub: 'Barras de 12 m', img: 'vergalhao', use: 'Lajes, vigas, pilares e fundações' },
   { name: 'Tela soldada', sub: 'Várias espessuras', img: 'tela-soldada', use: 'Lajes, pisos e contrapisos' },
   { name: 'Metalon', sub: 'Barras de 6 m', img: 'metalon', use: 'Portões, grades e serralheria' },
