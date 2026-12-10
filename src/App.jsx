@@ -60,15 +60,15 @@ function Hero() {
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-steel-950 via-steel-950/85 to-steel-950/30" />
       <div className="mx-auto max-w-6xl px-5 py-16 sm:py-24 lg:py-28">
         <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-forge/40 bg-forge/10 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-forge">
-          <span className="h-1.5 w-1.5 rounded-full bg-forge" /> Telhas de galvalume · São Lourenço – MG
+          <span className="h-1.5 w-1.5 rounded-full bg-forge" /> Telhas · São Lourenço – MG
         </p>
         <h1 className="font-display max-w-3xl text-4xl font-extrabold uppercase leading-[1.05] text-white sm:text-6xl">
-          Telhas de galvalume com o <span className="text-forge">melhor preço</span>.
+          Telhas sanduíche, galvanizadas e galvalume com o <span className="text-forge">melhor preço</span>.
         </h1>
         <p className="mt-6 max-w-xl text-lg text-slate-300">
-          Telhas metálicas e termoacústicas para casa, galpão e comércio — e tudo em ferro e aço pra sua obra: vergalhão, tela soldada, metalon, tubos e perfis. Peça seu orçamento agora, sem sair de casa.</p>
+          Telhas sanduíche (termoacústicas), galvanizadas e galvalume para casa, galpão e comércio — e tudo em ferro e aço pra sua obra: vergalhão, tela soldada, metalon, tubos e perfis. Peça seu orçamento agora, sem sair de casa.</p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento de telhas de galvalume." label="Orçar telhas no WhatsApp" className="text-base" />
+          <WaButton text="Olá! Vim pelo Google e gostaria de um orçamento de telhas." label="Orçar telhas no WhatsApp" className="text-base" />
           <a
             href="#produtos"
             className="inline-flex items-center justify-center rounded-lg border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
@@ -77,7 +77,7 @@ function Hero() {
           </a>
         </div>
         <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm font-medium text-slate-200">
-          {['Atacado e varejo', 'Retire na loja', 'Resposta rápida no WhatsApp'].map((t) => (
+          {['Atacado e varejo', 'Retire na loja', BUSINESS.hours].map((t) => (
             <li key={t} className="flex items-center gap-2">
               <svg viewBox="0 0 20 20" className="h-5 w-5 text-forge" fill="currentColor" aria-hidden="true"><path d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0z" /></svg>
               {t}
@@ -133,15 +133,15 @@ function Products() {
             </div>
           </article>
         ))}
-        <article className="flex flex-col justify-between rounded-xl bg-steel-900 p-6 text-white">
+        <article className="flex flex-col justify-between gap-6 rounded-xl bg-steel-900 p-6 text-white lg:col-span-3 lg:flex-row lg:items-center">
           <div>
             <h3 className="font-display text-2xl font-bold uppercase text-forge">E muito mais</h3>
-            <ul className="mt-3 space-y-1.5 text-slate-300">
+            <ul className="mt-3 space-y-1.5 text-slate-300 lg:flex lg:flex-wrap lg:gap-x-8 lg:space-y-0">
               {ALSO.map((a) => (<li key={a} className="flex gap-2"><span className="text-forge">▸</span>{a}</li>))}
             </ul>
             <p className="mt-4 text-sm text-slate-400">Não achou o que precisa? Pergunte — trabalhamos com muitas medidas.</p>
           </div>
-          <WaButton text="Olá! Vim pelo Google. Vocês têm outros materiais além dos que estão no site?" label="Perguntar no WhatsApp" className="mt-6 !py-3 text-sm" />
+          <WaButton text="Olá! Vim pelo Google. Vocês têm outros materiais além dos que estão no site?" label="Perguntar no WhatsApp" className="!py-3 text-sm lg:shrink-0" />
         </article>
       </div>
     </section>
@@ -240,7 +240,7 @@ function QuoteForm() {
           <button type="submit" className="mt-6 flex w-full items-center justify-center gap-2 rounded-lg bg-[#25D366] px-6 py-4 text-base font-bold text-steel-950 transition hover:bg-[#1fbd5a]">
             <WhatsIcon /> Enviar pelo WhatsApp
           </button>
-          <p className="mt-3 text-center text-xs text-slate-500">Ao enviar, o WhatsApp abre com sua mensagem. Nada é enviado antes disso.</p>
+          <p className="mt-3 text-center text-xs text-slate-500">Ao enviar, o WhatsApp abre com sua mensagem. Nada é enviado antes disso. Atendimento: {BUSINESS.hours.toLowerCase()}.</p>
         </form>
       </div>
     </section>

@@ -1,11 +1,12 @@
 export const PRODUCTS = [
-  { name: 'Telhas de galvalume', sub: 'Metálicas e termoacústicas', img: 'telhas-destaque', use: 'Casas, galpões e comércios — consulte tipos, tamanhos e cores', featured: true },
+  { name: 'Telhas', sub: 'Sanduíche, galvanizadas e galvalume', img: 'telhas-destaque', use: 'Casas, galpões e comércios — consulte tipos, tamanhos e cores', featured: true },
   { name: 'Vergalhão', sub: 'Barras de 12 m', img: 'vergalhao', use: 'Lajes, vigas, pilares e fundações' },
   { name: 'Tela soldada', sub: 'Várias espessuras', img: 'tela-soldada', use: 'Lajes, pisos e contrapisos' },
   { name: 'Metalon', sub: 'Barras de 6 m', img: 'metalon', use: 'Portões, grades e serralheria' },
   { name: 'Tubos de ferro', sub: 'Barras de 6 m', img: 'tubos', use: 'Estruturas, cercas e instalações' },
   { name: 'Perfil U', sub: 'Barras de 6 m', img: 'perfil-u', use: 'Estruturas, coberturas e serralheria' },
   { name: 'Cantoneira', sub: 'Barras de 6 m', img: 'cantoneira', use: 'Prateleiras, suportes e reforços' },
+  { name: 'Tambores e bombonas', sub: 'Vários tamanhos', img: 'tambores', use: 'Para armazenar e transportar — consulte medidas' },
 ]
 
 export const ALSO = ['Chapas de ferro', 'Vigas', 'Treliça pronta', 'Ferro usado por metro']
